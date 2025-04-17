@@ -1,0 +1,114 @@
+![dogamma](https://github.com/user-attachments/assets/9654c516-db08-4da1-a922-bb653c4c54cc)
+
+
+# **Preparation**
+
+**0)** Create a folder likeso to get everything tightly organised, **Don't use a folder within your Downloads, Program Files, Desktop or One Drive Documents folders**: `C:\Dogamma\Mods`, `C:\Dogamma\Modmanager`
+
+![image](https://github.com/user-attachments/assets/81ed7511-bd86-4ae3-aa4b-71054ce273e7)
+
+____________
+
+**1)** Get the modlist from Nexus mods. It is recommended to store all the archives in a single folder, for instance `C:\Dogamma\Mods`, **DO NOT EXTRACT THE MODS**:
+<https://docs.google.com/spreadsheets/d/1vFs5EXxG8DO3hHJ1-HMKkhpcYMaq551pe6m77ocgW3Y/edit?usp=sharing>
+
+![image](https://github.com/user-attachments/assets/e6ae11fb-d8d5-4b0f-a407-50043e6703d8)
+
+____________
+
+**2)** Get Fluffy Mod Manager archive and store it in `C:\Dogamma\Modmanager` 
+<https://fluffyquack.com/tools/modmanager.zip>
+
+![image](https://github.com/user-attachments/assets/45b7f22c-1f2a-435d-9557-141a888fa2f0)
+
+____________
+
+**3)** Install Dragon's Dogma 2 (from Steam for instance). It should usually be in a folder such as `F:\SteamLibrary\steamapps\common\Dragons Dogma 2` or 
+`C:\Program Files (x86)\Steam\steamapps\common\Dragons Dogma 2`. Remember this path as you will need it (keep the folder open probably).
+
+![image](https://github.com/user-attachments/assets/e929f078-1742-4796-944f-3f6f298ce016)
+
+
+____________
+
+# **Installation**
+
+**1)** Go to the `C:\Dogamma\Modmanager` folder and extract the `modmanager.zip` archive.
+
+![image](https://github.com/user-attachments/assets/88c420dc-a120-48fc-a1cd-743e17559f4f)
+
+____________
+
+
+**2)** Double click on `Modmanager.exe`
+
+![image](https://github.com/user-attachments/assets/6b749883-2ef1-45ed-ae25-ba25c968bca1)
+
+____________
+
+
+**3)** The modmanager tells you to choose a game, select `Dragon's Dogma 2` in the list.
+
+![image](https://github.com/user-attachments/assets/84cbbb6f-8f1c-4be5-b00b-93c9289525bb)
+
+____________
+
+**4)** Then click on `Choose game folder` on the right (in red) and click on `Choose the game's executable`.
+
+![image](https://github.com/user-attachments/assets/73ab5343-d524-448f-b21b-8583817769cb)
+
+____________
+
+**5)** Select the DD2.exe in your Dragon's Dogma 2 install folder, such as `F:\SteamLibrary\steamapps\common\Dragons Dogma 2` or `C:\Program Files (x86)\Steam\steamapps\common\Dragons Dogma 2`.
+
+![image](https://github.com/user-attachments/assets/19ff9b4d-0c20-4ba7-85f2-42a2f7f9ba6b)
+
+____________
+
+**6)** In the modmanager window, click on `Modlist`.
+
+![image](https://github.com/user-attachments/assets/491e4ae5-02d3-46b4-acea-ffb54dd7b30e)
+
+____________
+
+**7)** Open your `C:\Dogamma\Mods` folder. Select all mods archives and Drag and drop all of them to the mod manager window. 
+
+![image](https://github.com/user-attachments/assets/15dc1042-bb02-4b0d-a60b-9e181b79e8df)
+
+```
+Alternatively if you don't like drag and dropping, go to the `C:\Dogamma\Modmanager\Games\DragonsDogma2\Mods` folder and copy all the downloaded mods in this folder. Then click on `Refresh mod list` in the modmanager window.
+```
+
+____________
+
+**8)** In the modmanager window, tick all the mods (the squares should all be white).
+
+![image](https://github.com/user-attachments/assets/05391f74-72ac-4008-92af-3fb6f9a076a3)
+
+____________
+
+**9)** In the modmanager window, click `Launch Game`. Dragon's Dogma 2 starts.
+
+```
+If no pop-up window entitled REFramework [v1.5.9.1+...] is visible in game, you did something wrong in the previous steps.
+```
+____________
+
+**10)** In game, on the gray RE Framework window, click on `LooseFilesLoader` menu, and tick `Enable Loose File Loader`.  Let the game run for 30 seconds. Close the game.
+
+![image](https://github.com/user-attachments/assets/8a0ee981-3798-43a9-9cc2-b8228af5e737)
+
+____________
+
+**11)** In Fluffy mod manager click on `Launch game`.
+
+____________
+
+**12)** To verify that the installation is finished, within the REFramework window in game, you should be able to open `Script Generated UI` > `Custom Difficulty Tweaks` > `Preset Save/Load` > see `dogamma` under "Available backups".
+
+![image](https://github.com/user-attachments/assets/ed1b2ec1-1fae-4729-ab38-301843ac4165)
+
+____________
+
+
+**13)** You are ready to play, remember to make a shortcut of the `C:\Dogamma\Modmanager\modmanager.exe` on the desktop as this is what you'll need to use to launch Dragon's Dogamma. You can press the `Insert` key to turn the in game REFramework windows On/Off.
