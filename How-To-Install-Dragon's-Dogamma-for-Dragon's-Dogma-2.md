@@ -99,7 +99,8 @@ ____________
 
 **10)** In game, on the gray RE Framework window, click on `LooseFilesLoader` menu, and tick `Enable Loose File Loader`.  Let the game run for 30 seconds. Close the REFramework window. Then close the game.
 
-![image](https://github.com/user-attachments/assets/8a0ee981-3798-43a9-9cc2-b8228af5e737)
+![image](https://github.com/user-attachments/assets/05a38373-1155-4420-b35c-992f8c08c397)
+
 
 ____________
 
