@@ -97,7 +97,7 @@ If no pop-up window entitled REFramework [v1.5.9.1+...] is visible in game, you 
 ```
 ____________
 
-**10)** In game, on the gray RE Framework window, click on `LooseFilesLoader` menu, and tick `Enable Loose File Loader`.  Let the game run for 30 seconds. Close the game.
+**10)** In game, on the gray RE Framework window, click on `LooseFilesLoader` menu, and tick `Enable Loose File Loader`.  Let the game run for 30 seconds. Close the REFramework window. Then close the game.
 
 ![image](https://github.com/user-attachments/assets/8a0ee981-3798-43a9-9cc2-b8228af5e737)
 
