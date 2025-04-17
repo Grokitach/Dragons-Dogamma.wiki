@@ -113,6 +113,18 @@ ____________
 
 **13)** You are ready to play, remember to make a shortcut of the `C:\Dogamma\Modmanager\modmanager.exe` on the desktop as this is what you'll need to use to launch Dragon's Dogamma. You can press the `Insert` key to turn the in game REFramework windows On/Off.
 
+____________
+
+
+# **Discussions, Feedback and Support**
+
+You can visit the Dragon's Dogamma Discord to chat about the project, get the latest news, give your feedback, and seek help and support on the installation procedure: http://discord.com/invite/TXtTh9ZhQZ
+
+
+____________
+
+
 # **Donations**
 
 If you like this project, you can support me by donating on PayPal: https://www.paypal.com/paypalme/GrokitachGAMMA
+
