@@ -9,7 +9,7 @@
 
 ____________
 
-**1)** Get the modlist from Nexus mods. It is recommended to store all the archives in a single folder, for instance `C:\Dogamma\Mods`, **DO NOT EXTRACT THE MODS**:
+**1)** Get the modlist from Nexus mods by downloading each mod individually (automation will come later, if possible). It is recommended to store all the archives in a single folder, for instance `C:\Dogamma\Mods`, **DO NOT EXTRACT THE MODS**:
 <https://docs.google.com/spreadsheets/d/1vFs5EXxG8DO3hHJ1-HMKkhpcYMaq551pe6m77ocgW3Y/edit?usp=sharing>
 
 ![image](https://github.com/user-attachments/assets/e6ae11fb-d8d5-4b0f-a407-50043e6703d8)
