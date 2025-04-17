@@ -114,6 +114,11 @@ ____________
 
 ![image](https://github.com/user-attachments/assets/ed1b2ec1-1fae-4729-ab38-301843ac4165)
 
+Also, the `LooseFileLoader` menu should display a big number for the "Loose files loaded" stat:
+
+![image](https://github.com/user-attachments/assets/c42ae84c-6b2a-4dc9-96c1-eb9e2a530b74)
+
+
 ____________
 
 
