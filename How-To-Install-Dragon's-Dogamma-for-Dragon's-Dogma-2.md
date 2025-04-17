@@ -89,6 +89,9 @@ ____________
 
 **9)** In the modmanager window, click `Launch Game`. Dragon's Dogma 2 starts.
 
+![image](https://github.com/user-attachments/assets/8d7ba062-1fd9-45a5-8a15-48f6d026ecb4)
+
+
 ```
 If no pop-up window entitled REFramework [v1.5.9.1+...] is visible in game, you did something wrong in the previous steps.
 ```
@@ -101,6 +104,9 @@ ____________
 ____________
 
 **11)** In Fluffy mod manager click on `Launch game`.
+
+![image](https://github.com/user-attachments/assets/71940595-ae30-4966-8d59-b5a0006c3799)
+
 
 ____________
 
