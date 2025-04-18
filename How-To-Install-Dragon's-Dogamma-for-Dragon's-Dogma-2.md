@@ -125,6 +125,21 @@ ____________
 
 **13)** You are ready to play, remember to make a shortcut of the `C:\Dogamma\Modmanager\modmanager.exe` on the desktop as this is what you'll need to use to launch Dragon's Dogamma. You can press the `Insert` key to turn the in game REFramework windows On/Off.
 
+
+____________
+
+
+# Troubleshooting 
+
+- If the game closes as soon as it starts, try disabling the « No Intro » mod.
+
+- If the game throws a runtime error at startup, try disabling the « Quality Water » mod.
+
+- A new game is recommended but not required.
+
+- The mods should not modify your pawn in illegal ways, meaning it should still be legit and not soft banned on Capcom servers.
+
+
 ____________
 
 
