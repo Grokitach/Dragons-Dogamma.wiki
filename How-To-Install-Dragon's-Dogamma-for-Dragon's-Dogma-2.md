@@ -140,6 +140,21 @@ ____________
 - The mods should not modify your pawn in illegal ways, meaning it should still be legit and not soft banned on Capcom servers.
 
 
+
+____________
+
+# **Updating mods**
+
+**1)** To update a mod, simply download the updated archive, drag and drop the archive on the modmanager, click refresh mods, disable the old version of the mod and activate the new version of the mod in the modlist.
+
+____________
+
+**2)** When updating Dogamma, you’ll loose the tweaks you made in the REFramework menu for the different mods. You can do the following to save your personal changes.
+
+**Keep in mind that any changes done in Dogamma updates to the mods configs will be lost when doing this, so it is perhaps better to note down the changes you made and reimplement them manually in the REFramework window in game after updating Dogamma.**
+
+If you want to keep your changes be sure to backup them by going into your game folder: `Dragon’s Dogma 2\reframework` and copy the data folder somewhere. Update Dogamma through the modmanager as described above in step 1 and paste the backed up data folder.
+
 ____________
 
 
