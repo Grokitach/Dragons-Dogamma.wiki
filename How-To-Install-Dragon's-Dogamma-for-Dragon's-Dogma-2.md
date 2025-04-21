@@ -57,6 +57,8 @@ ____________
 
 ![image](https://github.com/user-attachments/assets/73ab5343-d524-448f-b21b-8583817769cb)
 
+`/!\ It is possible that the modmanager finds the game automatically, in which case you will not have to do this and should already have a DD2 background in the window. Go to step 6.`
+
 ____________
 
 **5)** Select the DD2.exe in your Dragon's Dogma 2 install folder, such as `F:\SteamLibrary\steamapps\common\Dragons Dogma 2` or `C:\Program Files (x86)\Steam\steamapps\common\Dragons Dogma 2`.
