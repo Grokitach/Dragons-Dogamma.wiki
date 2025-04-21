@@ -57,7 +57,9 @@ ____________
 
 ![image](https://github.com/user-attachments/assets/73ab5343-d524-448f-b21b-8583817769cb)
 
-`/!\ It is possible that the modmanager finds the game automatically, in which case you will not have to do this and should already have a DD2 background in the window. Go to step 6.`
+```
+/!\ It is possible that the modmanager finds the game automatically, in which case you will not have to do this and should already have a DD2 background in the window. Go to step 6.
+```
 
 ____________
 
