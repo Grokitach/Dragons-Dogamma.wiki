@@ -135,9 +135,11 @@ ____________
 
 # Troubleshooting 
 
-- If the game closes as soon as it starts, try disabling the « No Intro » mod.
+- If the game closes as soon as it starts, try disabling the « No Intro » mod. Also remove the following DLL files from the Dragon’s Dogma 2 folder: `openvr_api.dll` and `_loader.dll`
 
 - If the game throws a runtime error at startup, try disabling the « Quality Water » mod.
+
+- If traders sell weapons and armors, make sure you have REFramework 1.5.9.1 (available in the modlist spreadsheet), LooseFileLoader is turned on, and Wild Loot mod is turned off. Make sure to turn on Dogamma last in the mod manager.
 
 - A new game is recommended but not required.
 
