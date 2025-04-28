@@ -97,7 +97,7 @@ ____________
 
 
 ```
-If no pop-up window entitled REFramework [v1.5.9.1+...] is visible in game, you did something wrong in the previous steps.
+If no pop-up window entitled REFramework [v1.5.9.1+...] is visible in game, you did something wrong in the previous steps. 1.5.6 version is known to have issues and should not be used.
 ```
 ____________
 
@@ -127,7 +127,7 @@ Also, the `LooseFileLoader` menu should display a big number for the "Loose file
 ____________
 
 
-**13)** You are ready to play, remember to make a shortcut of the `C:\Dogamma\Modmanager\modmanager.exe` on the desktop as this is what you'll need to use to launch Dragon's Dogamma. You can press the `Insert` key to turn the in game REFramework windows On/Off.
+**13)** You are ready to play, remember to make a shortcut of the `C:\Dogamma\Modmanager\modmanager.exe` on the desktop as this is what you'll need to use to launch Dragon's Dogamma. You can press the `Insert` key to turn the in game REFramework windows On/Off. The “endgroup()” errors in the REFramework UI is not an issue and is expected with the version 1.5.9.1.
 
 
 ____________
