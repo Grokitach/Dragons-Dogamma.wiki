@@ -147,13 +147,9 @@ ____________
 
 
 
-____________
-
 # **Updating mods**
 
 **1)** To update a mod, simply download the updated archive. Disable the old version of the mod in the mod manager. Go to `C:\Dogamma\Modmanager\Games\Dragon's Dogma 2\Mods` and delete the archive of the old version of the mod. Drag and drop the newly downloaded and up-to-date archive on the modmanager window. Click refresh mods. Enable the new version of the mod in the modlist.
-
-____________
 
 **2)** When updating Dogamma, you’ll loose the tweaks you made in the REFramework menu for the different mods. You can do the following to save your personal changes.
 
@@ -161,29 +157,23 @@ ____________
 
 If you want to keep your changes be sure to backup them by going into your game folder: `Dragon’s Dogma 2\reframework` and copy the data folder somewhere. Update Dogamma through the modmanager as described above in step 1 and paste the backed up data folder.
 
-____________
 
 
 # **Save Management**
 
 Dragon's Dogma 2 only allow a single save at a given time. If you want to have multiple saves with multiple characters, you can use the DD2 Save Manager tool: https://www.nexusmods.com/dragonsdogma2/mods/52
 
-____________
 
 
 # **New Game or New Game+?**
 
 Dogamma is designed mainly for a New Game experience. However since v1.8.3 a New Game Plus preset is available under Custom Difficulty Tweaks presets, select it within the REFramework window and click on "load backup". It makes enemies having twice more health and deal almost triple the damage as well as having a higher stagger resistance. Considering the new tools to empower your character, NG+ should remain somewhat challenging with these settings.
 
-____________
 
 
 # **Discussions, Feedback and Support**
 
 You can visit the Dragon's Dogamma Discord to chat about the project, get the latest news, give your feedback, and seek help and support on the installation procedure: http://discord.com/invite/TXtTh9ZhQZ
-
-
-____________
 
 
 # **Donations**
