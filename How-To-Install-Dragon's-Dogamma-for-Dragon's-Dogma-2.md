@@ -149,7 +149,7 @@ ____________
 
 # **Updating mods**
 
-**1)** To update a mod, simply download the updated archive. Disable the old version of the mod in the mod manager. Go to `C:\Dogamma\Modmanager\Games\Dragon's Dogma 2\Mods` and delete the archive of the old version of the mod. Drag and drop the newly downloaded and up-to-date archive on the modmanager window. Click refresh mods. Enable the new version of the mod in the modlist.
+**1)** To update a mod, simply download the updated archive. Disable the old version of the mod in the mod manager. Go to `C:\Dogamma\Modmanager\Games\Dragon's Dogma 2\Mods` and delete the archive of the old version of the mod. Drag and drop the newly downloaded and up-to-date archive on the modmanager window. Click refresh mods. Enable the new version of the mod in the modlist. Make sure to turn Dogamma on last.
 
 **2)** When updating Dogamma, you’ll loose the tweaks you made in the REFramework menu for the different mods. You can do the following to save your personal changes.
 
